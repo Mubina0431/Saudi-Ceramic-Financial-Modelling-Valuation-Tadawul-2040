@@ -1,0 +1,2 @@
+# Saudi-Ceramic-Financial-Modelling-Valuation-Tadawul-2040
+I just finished my first Saudi company project: a full financial model and DCF valuation of Saudi Ceramic Co. → Linked income statement, balance sheet and cash flow (2021A-2030E)  → Segment-wise revenue build  → PPE, lease, debt, zakat and working capital schedules  → Ratio analysis and 5-step DuPont  → DCF with WACC and a sensitivity table.
